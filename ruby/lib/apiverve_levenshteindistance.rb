@@ -4,6 +4,6 @@ require_relative "apiverve_levenshteindistance/client"
 
 module APIVerve
   module Levenshteindistance
-    VERSION = "1.2.6"
+    VERSION = "1.2.7"
   end
 end
